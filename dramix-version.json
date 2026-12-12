@@ -1,10 +1,28 @@
+
+Dramix version
+ · JSON
 {
-  "latest": "1.0.2",
+  "latest": "1.1.0",
   "min": "1.0.0",
   "store_url": "https://apps.apple.com/app/id6826194981",
   "notes": {
-    "ru": ["Новый логотип", "Новый план погашения с графиком"],
-    "en": ["New logo", "New repayment plan with a chart"],
-    "hy": ["Նոր լոգո", "Մարման նոր պլան՝ գրաֆիկով"]
+    "ru": [
+      "Напоминания о платежах по долгам, доходах и регулярных расходах",
+      "Бюджеты по категориям с прогнозом на конец месяца",
+      "Расходы из Apple Pay записываются сами",
+      "Dramix Premium — первый месяц бесплатно"
+    ],
+    "en": [
+      "Reminders for debt payments, income and regular expenses",
+      "Category budgets with a month-end forecast",
+      "Apple Pay purchases record themselves",
+      "Dramix Premium — first month free"
+    ],
+    "hy": [
+      "Հիշեցումներ պարտքերի վճարումների, եկամուտների և կանոնավոր ծախսերի մասին",
+      "Բյուջեներ ըստ կատեգորիաների՝ ամսվա վերջի կանխատեսումով",
+      "Apple Pay գնումները գրանցվում են ինքնուրույն",
+      "Dramix Premium՝ առաջին ամիսն անվճար"
+    ]
   }
 }
