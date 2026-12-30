@@ -4,22 +4,22 @@
   "store_url": "https://apps.apple.com/app/id6826194981",
   "notes": {
     "ru": [
-      "Apple Pay: повторный или отклонённый платёж больше не добавляется дважды",
-      "Новая простая установка команды Apple Pay",
-      "«Главное за месяц» в Аналитике",
-      "Напоминания подскажут, если уведомления выключены в iOS"
+      "Копия в iCloud: данные вернутся после переустановки или на новом телефоне",
+      "Виджеты на домашний экран и экран блокировки",
+      "Apple Pay: уведомление сразу после оплаты",
+      "Apple Pay: обновлена команда для записи покупок"
     ],
     "en": [
-      "Apple Pay: a repeated or declined payment is no longer added twice",
-      "Simpler Apple Pay shortcut setup",
-      "“This month at a glance” in Analytics",
-      "Reminders warn you if iOS notifications are off"
+      "iCloud backup: your data comes back after reinstalling or on a new phone",
+      "Widgets for the Home Screen and the Lock Screen",
+      "Apple Pay: a notification right after you pay",
+      "Apple Pay: updated shortcut for saving purchases"
     ],
     "hy": [
-      "Apple Pay. կրկնվող կամ մերժված վճարումն այլևս երկու անգամ չի ավելացվում",
-      "Apple Pay հրամանի նոր պարզ տեղադրում",
-      "«Ամսվա գլխավորը» Վերլուծության մեջ",
-      "Հիշեցումները կհուշեն, եթե ծանուցումներն անջատված են iOS-ում"
+      "Պատճեն iCloud-ում. տվյալները կվերադառնան վերատեղադրումից հետո կամ նոր հեռախոսում",
+      "Վիջեթներ գլխավոր էկրանի և կողպման էկրանի համար",
+      "Apple Pay. ծանուցում վճարելուց անմիջապես հետո",
+      "Apple Pay. թարմացվել է գնումները գրանցող հրամանը"
     ]
   },
   "wallet_shortcut": "https://www.icloud.com/shortcuts/ecf373fcba38408a90f261cf5aad2280"
